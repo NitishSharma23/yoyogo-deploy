@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: yoyogo-website
-        image: nitishsharma23/yoyogo-website:v1
+        image: nitishsharma23/yoyogo-website:v2
         ports:
         - containerPort: 80
 ---
